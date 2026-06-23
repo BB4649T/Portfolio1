@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaël CYRILLE — Développeur Full-Stack</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="cursor"></div>
+    <div id="cursor-ring"></div>
+    <div id="particles"></div>
+
+    <nav>
+        <div class="nav-brand" style="font-weight: 800; letter-spacing: 0.1em; font-size: 0.9rem;">FLR</div>
+        <ul class="nav-links">
+            <li><a href="#about">À PROPOS</a></li>
+            <li><a href="#skills">COMPÉTENCES</a></li>
+            <li><a href="#projects">PROJETS</a></li>
+            <li><a href="#formation">FORMATION</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <section id="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-glow2"></div>
+        <div class="hero-left">
+            <span class="hero-tag">// Disponible pour un stage · Antananarivo, Madagascar</span>
+            <h1 class="hero-title">Gaël<br>CYRILLE</h1>
+            <p class="hero-desc">
+                Développeur Full-Stack Junior — React · Next.js · Java · Node.js · PostgreSQL.<br>
+                Je construis des apps web & mobiles qui combinent logique robuste et interfaces mémorables.
+            </p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">→ VOIR MES PROJETS</a>
+                <a href="https://github.com/BB4649T" target="_blank" class="btn">⌥ GITHUB</a>
+                <a href="#contact" class="btn">✉ CONTACT</a>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-photo-container">
+                <img src="/static/removebg.png" alt="Photo de Cyrille Gaël" class="hero-photo" onerror="this.src='https://via.placeholder.com/320x400?text=Fabio+Lee'">
+                <div class="photo-badge"><span class="badge-dot"></span>Disponible · Stage</div>
+            </div>
+        </div>
+        <div class="hero-scroll">SCROLL</div>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title reveal">Qui suis-je<span style="color:var(--cyan)">?</span></h2>
+        <div class="about-grid">
+            <div class="about-text reveal-left">
+                <p>Étudiant en <strong>3ème année de Licence Informatique</strong> à la <span class="hl">HEI — Haute École d'Informatique d'Antananarivo</span>, parcours Écosystème Logiciel.</p>
+                <p>Passionné de développement, je maîtrise le <strong>frontend</strong> (React, Next.js, TypeScript) et le <strong>backend</strong> (Java, Node.js, PostgreSQL, Python). Je dispose aussi de bases solides en <strong>maintenance applicative</strong> et support technique.</p>
+                <p>Membre de l'équipe de foot <strong>ASFA 2</strong>, je cultive la discipline et l'esprit de compétition. Je suis aussi passionné par le <strong>dessin</strong>, la musique et les jeux vidéo — des sources d'inspiration pour mes projets.</p>
+                <p>À travers <span class="hl">7 projets réalisés</span>, j'ai développé un solide sens de la rigueur, de l'initiative, et une capacité à travailler en autonomie comme en équipe.</p>
+                <p>Je suis activement <strong>à la recherche d'un stage</strong> en développement informatique (front-end / IA / Data).</p>
+            </div>
+            <div class="stats-grid reveal-right">
+                <div class="stat-item">
+                    <div class="stat-num"><span class="count-up" data-target="7">0</span>+</div>
+                    <div class="stat-label">Projets réalisés</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num"><span class="count-up" data-target="5">0</span></div>
+                    <div class="stat-label">Langues parlées</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">L3</div>
+                    <div class="stat-label">Licence Info HEI</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">∞</div>
+                    <div class="stat-label">Curiosité</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title reveal">Stack technique</h2>
+        <div class="skills-grid reveal">
+            <div class="skill-chip"><div class="skill-icon">☕</div><div class="skill-name">Java</div></div>
+            <div class="skill-chip"><div class="skill-icon">⚛️</div><div class="skill-name">React.js</div></div>
+            <div class="skill-chip"><div class="skill-icon">📱</div><div class="skill-name">React Native</div></div>
+            <div class="skill-chip"><div class="skill-icon">▲</div><div class="skill-name">Next.js</div></div>
+            <div class="skill-chip"><div class="skill-icon">𝗧𝗦</div><div class="skill-name">TypeScript</div></div>
+            <div class="skill-chip"><div class="skill-icon">🐍</div><div class="skill-name">Python</div></div>
+            <div class="skill-chip"><div class="skill-icon">🐘</div><div class="skill-name">PostgreSQL</div></div>
+            <div class="skill-chip"><div class="skill-icon">🌿</div><div class="skill-name">Git / GitHub</div></div>
+            <div class="skill-chip"><div class="skill-icon">🐳</div><div class="skill-name">Docker</div></div>
+            <div class="skill-chip"><div class="skill-icon">🧰</div><div class="skill-name">VS Code</div></div>
+            <div class="skill-chip"><div class="skill-icon">🛠️</div><div class="skill-name">Maintenance</div></div>
+            <div class="skill-chip"><div class="skill-icon">🎮</div><div class="skill-name">C#</div></div>
+            <div class="skill-chip"><div class="skill-icon">🎨</div><div class="skill-name">HTML / CSS</div></div>
+        </div>
+        <div class="soft-skills-grid reveal">
+            <div class="soft-skill-chip">Communication</div>
+            <div class="soft-skill-chip">Esprit d'équipe</div>
+            <div class="soft-skill-chip">Résolution de problèmes</div>
+            <div class="soft-skill-chip">Organisation</div>
+            <div class="soft-skill-chip">Créativité</div>
+            <div class="soft-skill-chip">Autonomie</div>
+        </div>
+        <div class="skill-bar-section">
+            <div class="skill-bar-item reveal">
+                <div class="skill-bar-head"><span class="skill-bar-name">Frontend (React / Next.js)</span><span class="skill-bar-pct">85%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item reveal">
+                <div class="skill-bar-head"><span class="skill-bar-name">Backend (Java / Node.js)</span><span class="skill-bar-pct">80%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item reveal">
+                <div class="skill-bar-head"><span class="skill-bar-name">Base de données (PostgreSQL)</span><span class="skill-bar-pct">75%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar-item reveal">
+                <div class="skill-bar-head"><span class="skill-bar-name">Python / Airflow / Data</span><span class="skill-bar-pct">70%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-bar-item reveal">
+                <div class="skill-bar-head"><span class="skill-bar-name">Mobile Android</span><span class="skill-bar-pct">65%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title reveal">Ce que j'ai construit</h2>
+        <div class="projects-grid">
+            <div class="project-card tilt reveal">
+                <a href="https://github.com/BB4649T/FinalWeb1" target="_blank" style="text-decoration: none;" class="lien">
+                <h3 class="project-title">Site web Restaurant</h3>
+                <p class="project-desc">Application web complète pour la présentation et la gestion d'un restaurant — menu, réservations, interface admin.</p>
+                <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span></div>
+                </a>
+            </div>
+            <div class="project-card tilt reveal">
+                <a href="https://github.com/BB4649T/Championnat-foot-2025" target="_blank" style="text-decoration: none;" class="lien">
+                <h3 class="project-title">Backend Gestion FIFA</h3>
+                <p class="project-desc">API backend robuste pour la gestion de tournois et de données FIFA — équipes, scores, classements en temps réel.</p>
+                <div class="project-tags"><span class="tag">Java</span><span class="tag">REST API</span><span class="tag">PostgreSQL</span></div>
+                </a>
+            </div>
+            <div class="project-card tilt reveal">
+                <a href="https://github.com/LucaAntsa/HEI_ADMIN_G6" target="_blank" style="text-decoration: none;" class="lien">
+                <h3 class="project-title">Test cypress sur REACT-ADMIN</h3>
+                <p class="project-desc">Test d'un site end-to-end et aussi amélioration</p>
+                <div class="project-tags"><span class="tag">React Native</span><span class="tag">Java</span><span class="tag">SQLite</span></div>
+                </a>
+            </div>
+            <div class="project-card tilt reveal">
+                <a href="https://github.com/BB4649T/Examen-IA2" target="_blank" style="text-decoration: none;" class="lien">
+                <h3 class="project-title">Pipeline Météo Airflow</h3>
+                <p class="project-desc">Pipeline Python / Apache Airflow automatisé pour collecter, transformer et stocker les données météo journalières.</p>
+                <div class="project-tags"><span class="tag">Python</span><span class="tag">Airflow</span><span class="tag">ETL</span></div>
+                </a>
+            </div>
+            <div class="project-card tilt reveal">
+                <a href="https://github.com/LucaAntsa/Examen_Web3" target="_blank" style="text-decoration: none;" class="lien">
+                <h3 class="project-title">TicketPlace</h3>
+                <p class="project-desc">Plateforme web d'achat de tickets pour des événements — gestion des réservations, sièges, paiements sécurisés.</p>
+                <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Stripe</span></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="formation">
+        <h2 class="section-title reveal">Parcours académique</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">2023</div>
+                <div class="timeline-title">Baccalauréat Série D — Mention Assez Bien</div>
+                <div class="timeline-sub">Esca Antanimena</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-year">2023 — 2026</div>
+                <div class="timeline-title">Licence Informatique — Écosystème Logiciel (L1 → L3)</div>
+                <div class="timeline-sub">HEI — Haute École d'Informatique · Antananarivo</div>
+            </div>
+        </div>
+        <div style="margin-top:5rem" class="reveal">
+            <p class="section-label">// Langues</p>
+            <div style="margin-top:1.5rem; display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border); border:1px solid var(--border);">
+                <div class="stat-item">
+                    <div class="stat-label" style="margin-top:0.5rem;">Malagasy</div>
+                    <div style="font-size:0.78rem;color:var(--cyan);margin-top:0.3rem;">Langue maternelle</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label" style="margin-top:0.5rem;">Français</div>
+                    <div style="font-size:0.78rem;color:var(--cyan);margin-top:0.3rem;">Niveau C1</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label" style="margin-top:0.5rem;">Anglais</div>
+                    <div style="font-size:0.78rem;color:var(--cyan);margin-top:0.3rem;">Niveau B2</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label" style="margin-top:0.5rem;">Allemand</div>
+                    <div style="font-size:0.78rem;color:var(--cyan);margin-top:0.3rem;">Niveau A2</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label" style="margin-top:0.5rem;">Espagnol</div>
+                    <div style="font-size:0.78rem;color:var(--cyan);margin-top:0.3rem;">Notion</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-glow"></div>
+        <h2 class="contact-title reveal">
+            Travaillons<br><span style="color:transparent;-webkit-text-stroke:1.5px rgba(0,200,255,0.6)">ensemble</span>
+        </h2>
+        <p class="contact-sub reveal">
+            Je suis disponible pour un stage en développement full-stack ou backend.<br>
+            N'hésitez pas à me contacter !
+        </p>
+        <div class="contact-links reveal">
+            <a class="contact-link" href="mailto:hei.gael.9@gmail.com"><span>✉</span> hei.gael.9@gmail.com</a>
+            <a class="contact-link" href="tel:+261347484149"><span>☎</span> +261 34 74 841 49</a>
+            <a class="contact-link" href="https://github.com/BB4649T" target="_blank"><span>⌥</span> github.com/BB4649T</a>
+        </div>
+    </section>
+
+    <footer>
+        <span class="footer-brand">Gaël CYRILLE</span>
+        <span>Développeur Full-Stack Junior · Antananarivo <span style="animation:blink 1.2s step-end infinite;display:inline-block">_</span></span>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
